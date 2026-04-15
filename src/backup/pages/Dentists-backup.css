@@ -1,0 +1,123 @@
+.dentists-section {
+  padding: 90px 10%;
+  background: #f9fbff;
+}
+
+.dentists-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dentists-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.dentists-tag {
+  color: #2b6cb0;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.dentists-header h2 {
+  font-size: 42px;
+  color: #111;
+  margin-bottom: 14px;
+  font-weight: 600;
+}
+
+.dentists-header h2 span {
+  font-style: italic;
+  font-weight: 500;
+  color: #2b6cb0;
+}
+
+.dentists-subtext {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #666;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.dentists-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.dentist-card {
+  position: relative;
+  height: 320px;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #eaf2ff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+  transition: transform 0.35s ease;
+}
+
+.dentist-card:hover {
+  transform: translateY(-8px);
+}
+
+.dentist-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* bottom overlay theme according to your site */
+.dentist-overlay {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  padding: 22px 16px 16px;
+  background: linear-gradient(
+    to top,
+    rgba(43, 108, 176, 0.95) 0%,
+    rgba(43, 108, 176, 0.75) 35%,
+    rgba(43, 108, 176, 0.15) 75%,
+    rgba(43, 108, 176, 0) 100%
+  );
+  color: #fff;
+}
+
+.dentist-overlay h3 {
+  font-size: 24px;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.dentist-overlay p {
+  font-size: 14px;
+  opacity: 0.95;
+}
+
+/* responsive */
+@media (max-width: 1024px) {
+  .dentists-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .dentists-section {
+    padding: 70px 6%;
+  }
+
+  .dentists-header h2 {
+    font-size: 32px;
+  }
+
+  .dentists-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dentist-card {
+    height: 340px;
+  }
+}

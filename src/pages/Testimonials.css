@@ -1,0 +1,156 @@
+.testimonials-section {
+  padding: 90px 10%;
+  background: #f9fbff;
+}
+
+.testimonials-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.testimonials-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.testimonials-tag {
+  color: #2b6cb0;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.testimonials-header h2 {
+  font-size: 42px;
+  color: #111;
+  margin-bottom: 14px;
+  font-weight: 600;
+}
+
+.testimonials-header h2 span {
+  color: #2b6cb0;
+  font-style: italic;
+  font-weight: 500;
+}
+
+.testimonials-subtext {
+  max-width: 620px;
+  margin: 0 auto;
+  color: #666;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.testimonial-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.05);
+  transition: 0.3s ease;
+  border: 1px solid #edf2f7;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-6px);
+}
+
+.testimonial-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.testimonial-top img {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.testimonial-top h4 {
+  font-size: 18px;
+  color: #111;
+  margin-bottom: 5px;
+}
+
+.testimonial-stars {
+  font-size: 14px;
+  color: #f4b400;
+  letter-spacing: 2px;
+}
+
+.testimonial-review {
+  font-size: 15px;
+  color: #444;
+  line-height: 1.8;
+  margin-bottom: 26px;
+  min-height: 120px;
+}
+
+.testimonial-footer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: auto;
+}
+
+.google-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.google-icon img {
+  width: 22px;
+  height: 22px;
+}
+
+.testimonial-footer span {
+  display: block;
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 2px;
+}
+
+.testimonial-footer h5 {
+  font-size: 18px;
+  color: #111;
+  font-weight: 600;
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .testimonials-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .testimonials-section {
+    padding: 70px 6%;
+  }
+
+  .testimonials-header h2 {
+    font-size: 32px;
+  }
+
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonial-review {
+    min-height: auto;
+  }
+}

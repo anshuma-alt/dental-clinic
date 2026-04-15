@@ -1,0 +1,91 @@
+.how-section {
+  padding: 80px 10%;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.how-header span {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #999;
+}
+
+.how-header h2 {
+  font-size: 36px;
+  margin: 10px 0;
+}
+
+.how-header em {
+  font-style: italic;
+  font-weight: 500;
+}
+
+.how-header p {
+  max-width: 600px;
+  margin: auto;
+  color: #777;
+  font-size: 14px;
+}
+
+/* GRID */
+.how-grid {
+  margin-top: 50px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* CARD */
+.how-card {
+  background: #eee;
+  padding: 30px 20px;
+  border-radius: 16px;
+  transition: 0.3s;
+}
+
+.how-card:hover {
+  transform: translateY(-10px);
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* ICON */
+.icon-box {
+  font-size: 30px;
+  color: #ff7a00;
+  margin-bottom: 20px;
+}
+
+/* TEXT */
+.step {
+  display: inline-block;
+  margin-bottom: 10px;
+  font-size: 12px;
+  color: #ff7a00;
+  border: 1px solid #ff7a00;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+.how-card h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.how-card p {
+  font-size: 13px;
+  color: #777;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .how-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .how-grid {
+    grid-template-columns: 1fr;
+  }
+}
